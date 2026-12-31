@@ -3,7 +3,7 @@
  *
  * Purpose: decouple the inpainting pipeline from any single remote
  * inference provider. As of #1240 the default wired provider is Alibaba
- * Cloud DashScope (`qwen-image-2.1-pro`); OpenAI GPT-Image was added as
+ * Cloud DashScope (`qwen-image-3.5`); OpenAI GPT-Image was added as
  * a second wired provider in #1506 (`openai-adapter.ts`). The `fal` and
  * `replicate` adapters were retired (their modules deleted, their
  * `INFERENCE_PROVIDER` values are accepted by the parser but rejected at

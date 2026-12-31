@@ -36,13 +36,13 @@
  *
  * Ballpark spend baseline at the default limits (approximate list prices,
  * Oct 2026 — re-check before relying on these):
- * - Alibaba Cloud DashScope qwen-image-2.1-pro: ~$0.04/image →
- *   20/day ≈ $0.80/day max
+ * - Alibaba Cloud DashScope qwen-image-3.5: ~$0.02–0.03/image →
+ *   20/day ≈ $0.60/day max
  * - OpenAI gpt-4o-mini copy generation: ~$0.0002/generation → 50/day
  *   ≈ $0.01/day max
  * - Browserless PDF: ~$0.001–0.006/export on scaled plans → 20/day
  *   ≈ $0.12/day max
- * Worst case per user ≈ $0.95/day (~$28/month at the cap every single
+ * Worst case per user ≈ $0.73/day (~$22/month at the cap every single
  * day) — compare against the providers' dashboard spend alerts.
  */
 
