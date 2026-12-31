@@ -1,0 +1,221 @@
+{
+ "qwen-2.1-pro": {
+  "output_size": [
+   2048,
+   1536
+  ],
+  "union_coverage_pct": 98.15,
+  "untouched_pixels": 58173,
+  "steps": [
+   {
+    "step": 1,
+    "latency_s": 24.2,
+    "whole_frame_mean_delta": 39.573,
+    "untouched_mean_delta": 4.93
+   },
+   {
+    "step": 2,
+    "latency_s": 31.8,
+    "whole_frame_mean_delta": 46.314,
+    "untouched_mean_delta": 3.983
+   },
+   {
+    "step": 3,
+    "latency_s": 26.8,
+    "whole_frame_mean_delta": 72.709,
+    "untouched_mean_delta": 4.09
+   },
+   {
+    "step": 4,
+    "latency_s": 29.6,
+    "whole_frame_mean_delta": 84.771,
+    "untouched_mean_delta": 4.375
+   },
+   {
+    "step": 5,
+    "latency_s": 27.4,
+    "whole_frame_mean_delta": 90.137,
+    "untouched_mean_delta": 4.639
+   },
+   {
+    "step": 6,
+    "latency_s": 27.7,
+    "whole_frame_mean_delta": 92.539,
+    "untouched_mean_delta": 4.724
+   },
+   {
+    "step": 7,
+    "latency_s": 29.4,
+    "whole_frame_mean_delta": 94.128,
+    "untouched_mean_delta": 4.653
+   },
+   {
+    "step": 8,
+    "latency_s": 28.5,
+    "whole_frame_mean_delta": 95.451,
+    "untouched_mean_delta": 4.64
+   },
+   {
+    "step": 9,
+    "latency_s": 27.8,
+    "whole_frame_mean_delta": 96.495,
+    "untouched_mean_delta": 4.672
+   },
+   {
+    "step": 10,
+    "latency_s": 29.3,
+    "whole_frame_mean_delta": 97.601,
+    "untouched_mean_delta": 4.904
+   }
+  ],
+  "step10_untouched_drift": 4.904,
+  "step10_whole_frame_delta": 97.601,
+  "total_latency_s": 282.5
+ },
+ "qwen-3.5": {
+  "output_size": [
+   2048,
+   1536
+  ],
+  "union_coverage_pct": 48.04,
+  "untouched_pixels": 1634386,
+  "steps": [
+   {
+    "step": 1,
+    "latency_s": 66.6,
+    "whole_frame_mean_delta": 30.809,
+    "untouched_mean_delta": 6.129
+   },
+   {
+    "step": 2,
+    "latency_s": 46.7,
+    "whole_frame_mean_delta": 31.658,
+    "untouched_mean_delta": 6.131
+   },
+   {
+    "step": 3,
+    "latency_s": 66.5,
+    "whole_frame_mean_delta": 32.389,
+    "untouched_mean_delta": 6.133
+   },
+   {
+    "step": 4,
+    "latency_s": 47.7,
+    "whole_frame_mean_delta": 33.548,
+    "untouched_mean_delta": 6.133
+   },
+   {
+    "step": 5,
+    "latency_s": 74.1,
+    "whole_frame_mean_delta": 35.436,
+    "untouched_mean_delta": 6.133
+   },
+   {
+    "step": 6,
+    "latency_s": 67.2,
+    "whole_frame_mean_delta": 35.452,
+    "untouched_mean_delta": 6.133
+   },
+   {
+    "step": 7,
+    "latency_s": 28.1,
+    "whole_frame_mean_delta": 35.52,
+    "untouched_mean_delta": 6.131
+   },
+   {
+    "step": 8,
+    "latency_s": 58.8,
+    "whole_frame_mean_delta": 35.606,
+    "untouched_mean_delta": 6.131
+   },
+   {
+    "step": 9,
+    "latency_s": 74.8,
+    "whole_frame_mean_delta": 37.312,
+    "untouched_mean_delta": 6.14
+   },
+   {
+    "step": 10,
+    "latency_s": 35.5,
+    "whole_frame_mean_delta": 36.63,
+    "untouched_mean_delta": 6.141
+   }
+  ],
+  "step10_untouched_drift": 6.141,
+  "step10_whole_frame_delta": 36.63,
+  "total_latency_s": 566.0
+ },
+ "gpt-image-2.6-sunburst": {
+  "output_size": [
+   1536,
+   1024
+  ],
+  "union_coverage_pct": 79.66,
+  "untouched_pixels": 319847,
+  "steps": [
+   {
+    "step": 1,
+    "latency_s": 24.9,
+    "whole_frame_mean_delta": 16.11,
+    "untouched_mean_delta": 2.749
+   },
+   {
+    "step": 2,
+    "latency_s": 20.7,
+    "whole_frame_mean_delta": 20.696,
+    "untouched_mean_delta": 2.814
+   },
+   {
+    "step": 3,
+    "latency_s": 22.9,
+    "whole_frame_mean_delta": 24.824,
+    "untouched_mean_delta": 2.945
+   },
+   {
+    "step": 4,
+    "latency_s": 21.0,
+    "whole_frame_mean_delta": 28.189,
+    "untouched_mean_delta": 3.084
+   },
+   {
+    "step": 5,
+    "latency_s": 21.0,
+    "whole_frame_mean_delta": 31.641,
+    "untouched_mean_delta": 3.383
+   },
+   {
+    "step": 6,
+    "latency_s": 22.5,
+    "whole_frame_mean_delta": 33.437,
+    "untouched_mean_delta": 3.636
+   },
+   {
+    "step": 7,
+    "latency_s": 22.5,
+    "whole_frame_mean_delta": 35.718,
+    "untouched_mean_delta": 4.134
+   },
+   {
+    "step": 8,
+    "latency_s": 22.3,
+    "whole_frame_mean_delta": 37.76,
+    "untouched_mean_delta": 4.494
+   },
+   {
+    "step": 9,
+    "latency_s": 21.5,
+    "whole_frame_mean_delta": 41.24,
+    "untouched_mean_delta": 4.793
+   },
+   {
+    "step": 10,
+    "latency_s": 19.7,
+    "whole_frame_mean_delta": 44.368,
+    "untouched_mean_delta": 5.604
+   }
+  ],
+  "step10_untouched_drift": 5.604,
+  "step10_whole_frame_delta": 44.368,
+  "total_latency_s": 219.0
+ }
+}

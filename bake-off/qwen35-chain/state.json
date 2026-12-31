@@ -1,0 +1,184 @@
+{
+ "qwen-2.1-pro": {
+  "steps": [
+   {
+    "step": 1,
+    "output_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/41/20261231/da561f35/4472049d-395f-962c-ac5e-d12f95c17eef.png?Expires=1798774032&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=Wa4K8%2B5iyrslwnBwGoNFis9rjt8%3D",
+    "latency_s": 24.2,
+    "file": "/home/hatch/workspace/staging-studio/bake-off/qwen35-chain/qwen-2.1-pro/step01.png"
+   },
+   {
+    "step": 2,
+    "output_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/4c/20261231/da561f35/b8e73d1a-dad0-9818-82f1-39ccd0e4b6eb.png?Expires=1798774067&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=WqYpW4A3cP3cYB3qzE6sOK03vlk%3D",
+    "latency_s": 31.8,
+    "file": "/home/hatch/workspace/staging-studio/bake-off/qwen35-chain/qwen-2.1-pro/step02.png"
+   },
+   {
+    "step": 3,
+    "output_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/ca/20261231/da561f35/fb71baad-e2a0-90c0-a540-9896c28dab82.png?Expires=1798774096&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=aYhhdKKAiCJT%2Bne1xWXg98tT79E%3D",
+    "latency_s": 26.8,
+    "file": "/home/hatch/workspace/staging-studio/bake-off/qwen35-chain/qwen-2.1-pro/step03.png"
+   },
+   {
+    "step": 4,
+    "output_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/88/20261231/da561f35/bd4a859e-78e0-96b0-a447-06c4d919c843.png?Expires=1798774128&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=IA2Ckmswb2Ds0SeKf9%2BZ6myvH3k%3D",
+    "latency_s": 29.6,
+    "file": "/home/hatch/workspace/staging-studio/bake-off/qwen35-chain/qwen-2.1-pro/step04.png"
+   },
+   {
+    "step": 5,
+    "output_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/c6/20261231/da561f35/fd975756-bd40-90ac-b96c-c2587d5bd48e.png?Expires=1798774160&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=oItdb5Dy1nZrl7q9dlwhsHcVhb8%3D",
+    "latency_s": 27.4,
+    "file": "/home/hatch/workspace/staging-studio/bake-off/qwen35-chain/qwen-2.1-pro/step05.png"
+   },
+   {
+    "step": 6,
+    "output_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/30/20261231/da561f35/329ed31d-1a0d-9fe1-a42c-2dd9b9b7bf89.png?Expires=1798774191&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=fIC9K5lPK34occ7d7qohyVEhoNI%3D",
+    "latency_s": 27.7,
+    "file": "/home/hatch/workspace/staging-studio/bake-off/qwen35-chain/qwen-2.1-pro/step06.png"
+   },
+   {
+    "step": 7,
+    "output_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/94/20261231/da561f35/0a400156-7d9c-9777-a311-860674efd309.png?Expires=1798774224&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=9Hakt8GWRIY807ud6g84AmlZhmw%3D",
+    "latency_s": 29.4,
+    "file": "/home/hatch/workspace/staging-studio/bake-off/qwen35-chain/qwen-2.1-pro/step07.png"
+   },
+   {
+    "step": 8,
+    "output_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/e0/20261231/da561f35/0b2bd2b2-f028-943f-bc97-ba88362793d3.png?Expires=1798774257&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=HGYAC4gBnBIJsf%2F0aHRTNlTzoJM%3D",
+    "latency_s": 28.5,
+    "file": "/home/hatch/workspace/staging-studio/bake-off/qwen35-chain/qwen-2.1-pro/step08.png"
+   },
+   {
+    "step": 9,
+    "output_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/60/20261231/da561f35/84edb38f-b7e6-9460-afc9-2964d623db5d.png?Expires=1798774289&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=SpME4%2FSAKxoYyTzurkqg7Rdp1Ig%3D",
+    "latency_s": 27.8,
+    "file": "/home/hatch/workspace/staging-studio/bake-off/qwen35-chain/qwen-2.1-pro/step09.png"
+   },
+   {
+    "step": 10,
+    "output_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/79/20261231/da561f35/a900327d-d53c-921a-a54a-7ce794596ffc.png?Expires=1798774321&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=NFeAYelLv1faPwTZGgW2EeqH5Gk%3D",
+    "latency_s": 29.3,
+    "file": "/home/hatch/workspace/staging-studio/bake-off/qwen35-chain/qwen-2.1-pro/step10.png"
+   }
+  ]
+ },
+ "qwen-3.5": {
+  "steps": [
+   {
+    "step": 1,
+    "output_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/ff/20261231/499159e3/60941759-4080-9d6a-88e8-5212ec7f5133.png?Expires=1798774393&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=aM156yQ6oOoETjrOFm4UD5IhpV0%3D",
+    "latency_s": 66.6,
+    "file": "/home/hatch/workspace/staging-studio/bake-off/qwen35-chain/qwen-3.5/step01.png"
+   },
+   {
+    "step": 2,
+    "output_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/00/20261231/499159e3/9bf83eb4-c0ed-9403-8f33-268cff96eb35.png?Expires=1798774442&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=yBFN90eQIeEarqlg%2Br1%2FZo2Jze8%3D",
+    "latency_s": 46.7,
+    "file": "/home/hatch/workspace/staging-studio/bake-off/qwen35-chain/qwen-3.5/step02.png"
+   },
+   {
+    "step": 3,
+    "output_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/53/20261231/499159e3/c2178049-aa8a-9d95-b111-9a46c802d98f.png?Expires=1798774511&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=4G%2BADZNRiZeKpPqwpcTfmci8G7E%3D",
+    "latency_s": 66.5,
+    "file": "/home/hatch/workspace/staging-studio/bake-off/qwen35-chain/qwen-3.5/step03.png"
+   },
+   {
+    "step": 4,
+    "output_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/99/20261231/499159e3/d93a91db-4253-9ab6-a498-82fc426bb0af.png?Expires=1798774561&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=Lrp0xIaHN%2FfRGkirplgQV%2BYBBak%3D",
+    "latency_s": 47.7,
+    "file": "/home/hatch/workspace/staging-studio/bake-off/qwen35-chain/qwen-3.5/step04.png"
+   },
+   {
+    "step": 5,
+    "output_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/67/20261231/499159e3/314f9416-1ac8-9201-9f8f-7add875ec271.png?Expires=1798774638&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=lB2XiWefGEY4N%2Fl2OQgxAQ68XLw%3D",
+    "latency_s": 74.1,
+    "file": "/home/hatch/workspace/staging-studio/bake-off/qwen35-chain/qwen-3.5/step05.png"
+   },
+   {
+    "step": 6,
+    "output_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/7c/20261231/499159e3/caef6594-e959-91c2-8c6e-5e605091b331.png?Expires=1798774708&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=vWJxexSUlgZLVRLMfoQMXdLwEx8%3D",
+    "latency_s": 67.2,
+    "file": "/home/hatch/workspace/staging-studio/bake-off/qwen35-chain/qwen-3.5/step06.png"
+   },
+   {
+    "step": 7,
+    "output_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/ce/20261231/499159e3/ae31bffb-5d5a-9b2f-b05a-77db5d587e7d.png?Expires=1798774738&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=Cz%2F%2Be5ULFK%2FsbAMeTdFJRp8xFDw%3D",
+    "latency_s": 28.1,
+    "file": "/home/hatch/workspace/staging-studio/bake-off/qwen35-chain/qwen-3.5/step07.png"
+   },
+   {
+    "step": 8,
+    "output_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/2d/20261231/499159e3/efdedf78-0068-9cca-a75c-84b52d4ea064.png?Expires=1798774800&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=QhLEYgZ4DA%2BY%2F7wpQS8mYXNA4UY%3D",
+    "latency_s": 58.8,
+    "file": "/home/hatch/workspace/staging-studio/bake-off/qwen35-chain/qwen-3.5/step08.png"
+   },
+   {
+    "step": 9,
+    "output_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/f8/20261231/499159e3/c2c5702d-4294-94d1-b451-959c45fb6132.png?Expires=1798774877&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=Nmr0n2gPbBAEyLry9cpM1dZbIso%3D",
+    "latency_s": 74.8,
+    "file": "/home/hatch/workspace/staging-studio/bake-off/qwen35-chain/qwen-3.5/step09.png"
+   },
+   {
+    "step": 10,
+    "output_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/32/20261231/499159e3/33d759bc-03d5-9fcc-b49c-6d08f4b29d4e.png?Expires=1798774915&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=jBNd%2BAPN2zncXQok9b5B5ZouUkc%3D",
+    "latency_s": 35.5,
+    "file": "/home/hatch/workspace/staging-studio/bake-off/qwen35-chain/qwen-3.5/step10.png"
+   }
+  ]
+ },
+ "gpt-image-2.6-sunburst": {
+  "steps": [
+   {
+    "step": 1,
+    "latency_s": 24.9,
+    "file": "/home/hatch/workspace/staging-studio/bake-off/qwen35-chain/gpt-image-2.6-sunburst/step01.png"
+   },
+   {
+    "step": 2,
+    "latency_s": 20.7,
+    "file": "/home/hatch/workspace/staging-studio/bake-off/qwen35-chain/gpt-image-2.6-sunburst/step02.png"
+   },
+   {
+    "step": 3,
+    "latency_s": 22.9,
+    "file": "/home/hatch/workspace/staging-studio/bake-off/qwen35-chain/gpt-image-2.6-sunburst/step03.png"
+   },
+   {
+    "step": 4,
+    "latency_s": 21.0,
+    "file": "/home/hatch/workspace/staging-studio/bake-off/qwen35-chain/gpt-image-2.6-sunburst/step04.png"
+   },
+   {
+    "step": 5,
+    "latency_s": 21.0,
+    "file": "/home/hatch/workspace/staging-studio/bake-off/qwen35-chain/gpt-image-2.6-sunburst/step05.png"
+   },
+   {
+    "step": 6,
+    "latency_s": 22.5,
+    "file": "/home/hatch/workspace/staging-studio/bake-off/qwen35-chain/gpt-image-2.6-sunburst/step06.png"
+   },
+   {
+    "step": 7,
+    "latency_s": 22.5,
+    "file": "/home/hatch/workspace/staging-studio/bake-off/qwen35-chain/gpt-image-2.6-sunburst/step07.png"
+   },
+   {
+    "step": 8,
+    "latency_s": 22.3,
+    "file": "/home/hatch/workspace/staging-studio/bake-off/qwen35-chain/gpt-image-2.6-sunburst/step08.png"
+   },
+   {
+    "step": 9,
+    "latency_s": 21.5,
+    "file": "/home/hatch/workspace/staging-studio/bake-off/qwen35-chain/gpt-image-2.6-sunburst/step09.png"
+   },
+   {
+    "step": 10,
+    "latency_s": 19.7,
+    "file": "/home/hatch/workspace/staging-studio/bake-off/qwen35-chain/gpt-image-2.6-sunburst/step10.png"
+   }
+  ]
+ }
+}

@@ -27,7 +27,7 @@
  * Required env (all read lazily inside `requireAlibabaEnv`):
  *   - ALIBABA_DASHSCOPE_API_KEY  — DashScope API key (Singapore / US-East / Beijing)
  *   - ALIBABA_BAILIAN_WORKSPACE_ID — Bailian workspace id, hosts the URL prefix
- *   - ALIBABA_INPAINT_MODEL       — DashScope model id (qwen-image-2.1-pro etc.)
+ *   - ALIBABA_INPAINT_MODEL       — DashScope model id (default qwen-image-3.5)
  */
 import { requireEnvVars } from "@/lib/env";
 import { getCircuitBreaker } from "@/lib/circuit-breaker";
@@ -107,8 +107,9 @@ function resolveAlibabaModel(logical: LogicalModel): string {
   switch (logical) {
     case LOGICAL_MODEL.FLUX_FILL: {
       // The configured `ALIBABA_INPAINT_MODEL` env overrides everything
-      // else; the default in .env.example is qwen-image-2.1-pro.
-      return process.env.ALIBABA_INPAINT_MODEL?.trim() || "qwen-image-2.1-pro";
+      // else; the default in .env.example is qwen-image-3.5 (the #1563
+      // bake-off winner for multi-round editing).
+      return process.env.ALIBABA_INPAINT_MODEL?.trim() || "qwen-image-3.5";
     }
     default: {
       // Exhaustiveness guard — adding a logical model without an Alibaba
@@ -209,6 +210,20 @@ async function dashscopeGenerate(
         n: 1,
         watermark: false,
         prompt_extend: true,
+        // Qwen-Image 3.5 only (Model Studio API reference, Dec 2026):
+        // `consistent_edit` turns on iterative-editing preservation of
+        // everything outside the requested edit, which is the property
+        // the #1563 bake-off measured (flat untouched-region drift over
+        // a 10-edit chain); `prompt_extend_mode: "agent"` pins 3.5's
+        // agentic prompt rewriting explicitly. Both are gated on the
+        // model id because the wire rejects them for the older series:
+        // `agent` mode on a 2.1-pro image-to-image request returns
+        // HTTP 400 (verified live Dec 30, 2026), and `consistent_edit`
+        // is documented as 3.5-only. `force_rgba` is never sent: it is
+        // mutually exclusive with `consistent_edit`.
+        ...(model === "qwen-image-3.5"
+          ? { prompt_extend_mode: "agent", consistent_edit: true }
+          : {}),
         // Issue #1362b: forward `strength` (0..1) + `seed` from the
         // caller's `LogicalInpaintInput`. `strength` defaults to 0.5
         // (DashScope's wire default — `parameters.strength` is

@@ -341,3 +341,72 @@ describe("Alibaba adapter — wire shape (issue #1362b, Stage B)", () => {
     expect(capturedBody!.parameters).not.toHaveProperty("seed");
   });
 });
+
+// ---------------------------------------------------------------------------
+// Qwen-Image 3.5 wire shape (issue #1563).
+//
+// 3.5 is the default model after the #1563 bake-off. Its two
+// model-specific parameters ride along only when the configured
+// model is qwen-image-3.5: `consistent_edit` (iterative-editing
+// preservation) and `prompt_extend_mode: "agent"` (agentic prompt
+// rewriting). The gate matters because the wire rejects them for
+// the older series — `agent` mode on a 2.1-pro image-to-image
+// request returns HTTP 400 (verified live Dec 30, 2026) — so an
+// ALIBABA_INPAINT_MODEL override back to 2.1-pro must not send them.
+// Same body-capture pattern as the Stage B block above.
+// ---------------------------------------------------------------------------
+
+describe("Alibaba adapter — Qwen-Image 3.5 wire shape (issue #1563)", () => {
+  let capturedBody: {
+    model?: string;
+    parameters?: Record<string, unknown>;
+  } | null;
+
+  beforeEach(() => {
+    capturedBody = null;
+    mockExecute.mockImplementation(async (thunk: () => Promise<unknown>) => {
+      return await thunk();
+    });
+    vi.stubGlobal(
+      "fetch",
+      vi.fn(async (_url: unknown, init?: RequestInit) => {
+        const bodyText = String(init?.body ?? "{}");
+        capturedBody = JSON.parse(bodyText);
+        return new Response(JSON.stringify(buildDashScopeResponse("https://dashscope-result-sz.oss-accelerate.aliyuncs.com/x.png")), {
+          status: 200,
+          headers: { "Content-Type": "application/json" },
+        });
+      }),
+    );
+  });
+
+  it("sends consistent_edit + prompt_extend_mode=agent when the model is qwen-image-3.5", async () => {
+    process.env.ALIBABA_INPAINT_MODEL = "qwen-image-3.5";
+    const { createAlibabaClient } = await import("@/lib/alibaba-adapter");
+    const client = createAlibabaClient();
+    const { LOGICAL_MODEL } = await import("@/lib/inference");
+    await client.submit(LOGICAL_MODEL.FLUX_FILL, {
+      input: { imageUrl: "https://example.com/room.jpg", prompt: "Stage it" },
+    });
+    expect(capturedBody).not.toBeNull();
+    expect(capturedBody!.model).toBe("qwen-image-3.5");
+    expect(capturedBody!.parameters).toMatchObject({
+      consistent_edit: true,
+      prompt_extend_mode: "agent",
+    });
+  });
+
+  it("omits the 3.5-only parameters when the model is qwen-image-2.1-pro", async () => {
+    process.env.ALIBABA_INPAINT_MODEL = "qwen-image-2.1-pro";
+    const { createAlibabaClient } = await import("@/lib/alibaba-adapter");
+    const client = createAlibabaClient();
+    const { LOGICAL_MODEL } = await import("@/lib/inference");
+    await client.submit(LOGICAL_MODEL.FLUX_FILL, {
+      input: { imageUrl: "https://example.com/room.jpg", prompt: "Stage it" },
+    });
+    expect(capturedBody).not.toBeNull();
+    expect(capturedBody!.model).toBe("qwen-image-2.1-pro");
+    expect(capturedBody!.parameters).not.toHaveProperty("consistent_edit");
+    expect(capturedBody!.parameters).not.toHaveProperty("prompt_extend_mode");
+  });
+});
